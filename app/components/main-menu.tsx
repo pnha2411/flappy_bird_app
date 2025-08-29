@@ -1,9 +1,9 @@
 "use client"
 
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
+import { Button } from "./ui/button"
+import { Card, CardContent, CardHeader, CardTitle } from "./ui/card"
 import { Trophy, Coins, Package, ShoppingCart, Settings, Play } from "lucide-react"
-import { WalletConnection } from "@/components/wallet-connection"
+import { WalletConnection } from "./wallet-connection"
 import type { GameState } from "@/app/page"
 
 interface MainMenuProps {

@@ -1,12 +1,12 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { GameScreen } from "@/components/game-screen"
-import { MainMenu } from "@/components/main-menu"
-import { Inventory } from "@/components/inventory"
-import { Shop } from "@/components/shop"
-import { Leaderboard } from "@/components/leaderboard"
-import { WalletProvider } from "@/components/wallet-provider"
+import { GameScreen } from "./components/game-screen"
+import { MainMenu } from "./components/main-menu"
+import { Inventory } from "./components/inventory"
+import { Shop } from "./components/shop"
+import { Leaderboard } from "./components/leaderboard"
+import { WalletProvider } from "./components/wallet-provider"
 import { useMiniKit } from '@coinbase/onchainkit/minikit';
 
 export type GameState = "menu" | "playing" | "gameOver" | "inventory" | "shop" | "leaderboard"

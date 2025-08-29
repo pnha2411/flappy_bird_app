@@ -1,9 +1,9 @@
 "use client"
 
-import { Button } from "@/components/ui/button"
-import { Card, CardContent } from "@/components/ui/card"
+import { Button } from "./ui/button"
+import { Card, CardContent } from "./ui/card"
 import { Wallet, LogOut } from "lucide-react"
-import { useWallet } from "@/components/wallet-provider"
+import { useWallet } from "./wallet-provider"
 
 export function WalletConnection() {
   const { isConnected, address, balance, connectWallet, disconnectWallet } = useWallet()

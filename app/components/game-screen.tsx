@@ -1,7 +1,7 @@
 "use client"
 
 import { useEffect, useRef, useState, useCallback } from "react"
-import { Button } from "@/components/ui/button"
+import { Button } from "./ui/button"
 import { ArrowLeft, Pause, Play } from "lucide-react"
 
 interface GameScreenProps {
